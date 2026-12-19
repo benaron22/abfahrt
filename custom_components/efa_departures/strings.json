@@ -1,0 +1,66 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "EFA Departures",
+        "description": "Choose the EFA service of your transport association and search for a stop.",
+        "data": {
+          "endpoint": "EFA service",
+          "custom_endpoint": "Custom EFA URL (only for \"Custom URL\")",
+          "stop_query": "Stop name"
+        },
+        "data_description": {
+          "custom_endpoint": "Base URL of the EFA service, e.g. https://efa.example.de/efa/",
+          "stop_query": "Part of the stop name, e.g. the city and the stop"
+        }
+      },
+      "stop": {
+        "title": "Choose a stop",
+        "data": {
+          "stop_id": "Stop"
+        }
+      },
+      "connections": {
+        "title": "Choose lines",
+        "description": "Select the lines and directions you want to see at {stop}.",
+        "data": {
+          "connections": "Lines and directions"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "The EFA service could not be reached.",
+      "invalid_endpoint": "This URL does not look like an EFA service with JSON support.",
+      "invalid_url": "Please enter a valid URL starting with http:// or https://.",
+      "no_stops": "No stops found for this search.",
+      "no_departures": "The service returned no departures for this stop.",
+      "no_connections": "Select at least one line.",
+      "unknown": "Unexpected error, see the Home Assistant log."
+    },
+    "abort": {
+      "already_configured": "This stop is already configured. Use its options to change the lines."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "EFA Departures options",
+        "data": {
+          "connections": "Lines and directions",
+          "scan_interval": "Update interval (seconds)",
+          "max_departures": "Departures per line"
+        }
+      }
+    },
+    "error": {
+      "no_connections": "Select at least one line."
+    }
+  },
+  "entity": {
+    "sensor": {
+      "last_update": {
+        "name": "Last update"
+      }
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "domain": "efa_departures",
+  "name": "EFA Departures",
+  "codeowners": [],
+  "config_flow": true,
+  "documentation": "https://github.com/YOUR-USER/ha-efa-departures",
+  "integration_type": "service",
+  "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/YOUR-USER/ha-efa-departures/issues",
+  "requirements": [],
+  "version": "0.1.0"
+}

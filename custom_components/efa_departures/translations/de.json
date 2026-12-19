@@ -1,0 +1,66 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "EFA Abfahrten",
+        "description": "Wähle die EFA-Auskunft deines Verkehrsverbunds und suche eine Haltestelle.",
+        "data": {
+          "endpoint": "EFA-Auskunft",
+          "custom_endpoint": "Eigene EFA-URL (nur bei \"Custom URL\")",
+          "stop_query": "Haltestellenname"
+        },
+        "data_description": {
+          "custom_endpoint": "Basis-URL der EFA-Auskunft, z. B. https://efa.example.de/efa/",
+          "stop_query": "Teil des Haltestellennamens, z. B. Ort und Haltestelle"
+        }
+      },
+      "stop": {
+        "title": "Haltestelle wählen",
+        "data": {
+          "stop_id": "Haltestelle"
+        }
+      },
+      "connections": {
+        "title": "Linien wählen",
+        "description": "Wähle die Linien und Richtungen, die du an {stop} sehen möchtest.",
+        "data": {
+          "connections": "Linien und Richtungen"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Die EFA-Auskunft ist nicht erreichbar.",
+      "invalid_endpoint": "Diese URL sieht nicht nach einer EFA-Auskunft mit JSON-Unterstützung aus.",
+      "invalid_url": "Bitte eine gültige URL mit http:// oder https:// angeben.",
+      "no_stops": "Keine Haltestellen zu dieser Suche gefunden.",
+      "no_departures": "Für diese Haltestelle wurden keine Abfahrten geliefert.",
+      "no_connections": "Bitte mindestens eine Linie auswählen.",
+      "unknown": "Unerwarteter Fehler, siehe Home-Assistant-Log."
+    },
+    "abort": {
+      "already_configured": "Diese Haltestelle ist bereits eingerichtet. Die Linien lassen sich über die Optionen ändern."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "EFA Abfahrten Optionen",
+        "data": {
+          "connections": "Linien und Richtungen",
+          "scan_interval": "Aktualisierungsintervall (Sekunden)",
+          "max_departures": "Abfahrten pro Linie"
+        }
+      }
+    },
+    "error": {
+      "no_connections": "Bitte mindestens eine Linie auswählen."
+    }
+  },
+  "entity": {
+    "sensor": {
+      "last_update": {
+        "name": "Letzte Aktualisierung"
+      }
+    }
+  }
+}
